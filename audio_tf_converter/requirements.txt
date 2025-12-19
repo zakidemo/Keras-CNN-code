@@ -1,0 +1,25 @@
+# Audio TF Converter Requirements
+# ================================
+
+# Core dependencies
+numpy>=1.20.0
+scipy>=1.7.0
+librosa>=0.9.0
+soundfile>=0.10.0
+
+# Image generation
+matplotlib>=3.4.0
+Pillow>=8.0.0
+
+# GUI (optional - for desktop application)
+PyQt5>=5.15.0
+
+# Optional dependencies for extended format support
+# audioread>=2.1.0  # For MP3 support
+# pydub>=0.25.0     # For additional format support
+
+# Development dependencies (optional)
+# pytest>=6.0.0
+# pytest-cov>=2.0.0
+# black>=21.0
+# flake8>=3.9.0
